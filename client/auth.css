@@ -1,0 +1,200 @@
+/* ---------- Reset ---------- */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* ---------- Body ---------- */
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#FF9933,#4CAF50);
+}
+
+/* ---------- Container ---------- */
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+/* ---------- Login & Signup Box ---------- */
+.box{
+    width:400px;
+    background:#fff;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 8px 25px rgba(0,0,0,.3);
+    animation:zoom .6s;
+}
+
+/* ---------- Animation ---------- */
+@keyframes zoom{
+    from{
+        transform:scale(.8);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+/* ---------- Headings ---------- */
+.box h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.box h2{
+    color:#FF9933;
+    margin-bottom:10px;
+}
+
+.box p{
+    color:#666;
+    margin-bottom:20px;
+}
+
+/* ---------- Inputs ---------- */
+.box input,
+.box select{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+    transition:.3s;
+}
+
+.box input:focus,
+.box select:focus{
+    border:2px solid #4CAF50;
+    outline:none;
+}
+
+/* ---------- Button ---------- */
+button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    border:none;
+    border-radius:8px;
+    background:linear-gradient(to right,#FF9933,#4CAF50);
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.03);
+}
+
+/* ---------- Links ---------- */
+.link{
+    margin-top:20px;
+}
+
+.link a{
+    color:#4CAF50;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.link a:hover{
+    color:#FF9933;
+}
+
+/* ---------- Checkbox ---------- */
+.remember{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-top:10px;
+    font-size:14px;
+}
+
+.remember label{
+    display:flex;
+    align-items:center;
+    gap:5px;
+}
+
+/* ---------- Forgot Password ---------- */
+.forgot{
+    color:#FF9933;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.forgot:hover{
+    color:#4CAF50;
+}
+
+/* ---------- Responsive ---------- */
+@media(max-width:500px){
+
+    .box{
+        width:90%;
+        padding:25px;
+    }
+
+    .box h1{
+        font-size:40px;
+    }
+
+}
+.popup{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+}
+
+.popup-content{
+    width:350px;
+    background:white;
+    margin:180px auto;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.popup-content button{
+    width:100px;
+    margin-top:15px;
+}
+/* Mobile Responsive */
+
+@media screen and (max-width:500px){
+
+.box{
+    width:95%;
+    padding:20px;
+}
+
+.box h1{
+    font-size:40px;
+}
+
+.box h2{
+    font-size:22px;
+}
+
+.box input,
+.box button{
+    font-size:16px;
+}
+}

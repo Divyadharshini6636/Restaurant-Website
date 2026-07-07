@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | Indian Spice Restaurant</title>
+
+<link rel="stylesheet" href="auth.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="box">
+
+<h1>🍴</h1>
+
+<h2>Indian Spice Restaurant</h2>
+
+<p>Welcome Back</p>
+
+<input
+type="email"
+id="email"
+placeholder="📧 Email Address"
+autocomplete="off">
+
+<input
+type="password"
+id="password"
+placeholder="🔒 Password"
+autocomplete="new-password">
+
+<button onclick="login()">LOGIN</button>
+
+<p class="link">
+New Customer?
+<a href="signup.html">Create Account</a>
+</p>
+
+</div>
+
+</div>
+<div id="popup" class="popup">
+    <div class="popup-content">
+        <h2>🍴 Indian Spice Restaurant</h2>
+        <p id="popupMessage"></p>
+        <button onclick="closePopup()">OK</button>
+    </div>
+</div>
+<script src="login.js"></script>
+
+</body>
+</html>

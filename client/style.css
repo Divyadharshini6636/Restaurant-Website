@@ -1,0 +1,320 @@
+body {
+      font-family: Arial, sans-serif;
+     header {
+     background: linear-gradient(to right, #90EE90, #FF9933);
+    margin: 0;
+     padding: 0;
+    }
+    header {
+      linear-gradient(to bottom, #f9f9f9, #ffffff) /* Light green */
+      text-align: center;
+      padding: 20px;
+    }
+   header h1 {
+  margin: 0;                 /* removes default spacing */
+  color: #333;               /* text color */
+  font-size: 36px;           /* make the heading larger */
+  font-weight: bold;         /* make it bold */
+  text-transform: uppercase; /* convert text to uppercase */
+  letter-spacing: 2px;       /* add spacing between letters */
+  font-family: 'Georgia', serif; /* change font style */
+  text-shadow: 2px 2px 4px #aaa; /* add subtle shadow */
+}
+.veg-icon, .nonveg-icon, .Dessert-icon {
+  display: inline-block;
+  width: 14px;   /* icon size */
+  height: 14px;
+  border-radius: 50%;
+  margin-left: 5px;
+}
+.veg-icon {
+  background-color: green;
+  border: 2px solid green;
+}
+.nonveg-icon {
+  background-color: red;
+  border: 2px solid red;
+}
+
+.Dessert-icon {
+  background-color:  #81D4FA;
+  border: 2px solid  #81D4FA;
+}
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(8,1fr);
+      gap: 20px;
+      padding: 20px;
+    }
+    .item {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 10px;
+      text-align: center;
+    }
+    .item img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    .item h3 {
+      margin: 10px 0 5px;
+    }
+    .item p {
+      margin: 5px 0;
+      color: #555;
+    }
+    .item button {
+     background: linear-gradient(to right, #FF9933, #90EE90);
+      border: none;
+      padding: 10px;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .item button:hover {
+      background: linear-gradient(to right, #CC6600, #66CC66)
+    }
+    .cart {
+      linear-gradient(to bottom, #FFF8DC, #FFD700)
+      padding: 20px;
+      border-top: 2px solid #ddd;
+    }
+.cart-icon {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 24px;   /* cart size */
+  color: #333;
+  cursor: pointer;
+}
+    .cart h2 {
+      margin-top: 0;
+    }
+    .cart ul {
+      list-style: none;
+      padding: 0;
+    }
+    .cart li {
+      margin: 5px 0;
+    }
+    .total {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+    #search{
+    width:300px;
+    padding:10px;
+    border-radius:5px;
+    border:1px solid gray;
+    font-size:16px;
+}
+#customerName,
+#customerPhone{
+
+width:250px;
+padding:10px;
+margin:5px;
+border-radius:5px;
+
+}
+#paymentMethod{
+    width:270px;
+    padding:10px;
+    border-radius:5px;
+    font-size:16px;
+}
+.popup{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+}
+
+.popup-content{
+    background:white;
+    width:350px;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    margin:150px auto;
+}
+
+.popup-content button{
+    padding:10px 20px;
+    background:green;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+footer{
+
+text-align:center;
+
+padding:20px;
+
+background:#333;
+
+color:white;
+
+margin-top:20px;
+
+}
+.profile-btn{
+position:absolute;
+top:20px;
+right:80px;
+padding:8px 15px;
+background:#2196F3;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.profile-btn:hover{
+background:#1565C0;
+}
+.order-card{
+border:1px solid #ddd;
+padding:15px;
+margin:20px 0;
+border-radius:10px;
+background:white;
+}
+
+.order-item{
+display:flex;
+align-items:center;
+gap:15px;
+margin-bottom:15px;
+}
+
+.food-image{
+width:100px;
+height:100px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.order-details{
+flex:1;
+}
+
+.order-total{
+font-weight:bold;
+font-size:18px;
+color:green;
+border-top:1px solid #ddd;
+padding-top:10px;
+}
+/* ===========================
+   Mobile Responsive Design
+=========================== */
+
+@media screen and (max-width:768px){
+
+header{
+    padding:15px;
+}
+
+header h1{
+    font-size:24px;
+}
+
+header p{
+    font-size:14px;
+}
+
+.profile-btn{
+    position:static;
+    margin-top:10px;
+}
+
+.cart-icon{
+    position:static;
+    margin-top:10px;
+    text-align:center;
+}
+
+.filters button{
+    width:45%;
+    margin:5px;
+}
+
+.menu{
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+    padding:10px;
+}
+
+.item img{
+    height:120px;
+}
+
+#search{
+    width:90%;
+}
+
+.cart{
+    padding:15px;
+}
+
+#customerName,
+#customerPhone,
+#paymentMethod{
+    width:100%;
+}
+
+.cart button{
+    width:100%;
+    margin-top:10px;
+}
+
+.popup-content{
+    width:90%;
+}
+
+footer{
+    font-size:14px;
+}
+}
+
+/* Extra Small Mobile */
+
+@media screen and (max-width:480px){
+
+header h1{
+    font-size:20px;
+}
+
+.menu{
+    grid-template-columns:1fr;
+}
+
+.item img{
+    height:180px;
+}
+
+.filters button{
+    width:100%;
+}
+
+.profile-btn{
+    width:100%;
+}
+
+.cart-icon{
+    font-size:20px;
+}
+
+.popup-content{
+    width:95%;
+}
+}

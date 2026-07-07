@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Indian Spice Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🍴 Indian Spice Restaurant</h1>
+    <p>Authentic Indian Flavors</p>
+<div class="cart-icon">
+    🛒 <span id="cart-count">0</span>
+    <button class="profile-btn" onclick="window.location.href='profile.html'">
+👤 Profile
+</button>
+  </div>
+  </header>
+<div class="filters" style="text-align:center; margin:20px;">
+  <button onclick="filterMenu('veg')">Veg</button>
+  <button onclick="filterMenu('nonveg')">Non-Veg</button>
+  <button onclick="filterMenu('Dessert')">Dessert</button>
+  <button onclick="filterMenu('all')">Show All</button>
+</div>
+<div class="menu-icons" style="text-align:center; margin:10px;">
+  <span class="veg-icon"></span> Veg Menu
+  &nbsp;&nbsp;&nbsp;
+  <span class="nonveg-icon"></span> Non-Veg Menu
+  &nbsp;&nbsp;&nbsp;
+  <span class="Dessert-icon"></span> Dessert Menu
+&nbsp;&nbsp;&nbsp;
+</div>
+<div style="text-align:center; margin:20px;">
+    <input type="text"
+           id="search"
+           placeholder="🔍 Search Food..."
+           onkeyup="searchMenu()">
+</div>
+<section class="menu">
+    <!-- Example items (keep all 15 as you had them) -->
+    <div class="item nonveg">
+      <img src="https://www.cubesnjuliennes.com/wp-content/uploads/2020/07/Chicken-Biryani-Recipe.jpg" alt="Chicken Biryani">
+      <h3>Chicken Biryani<span class="nonveg-icon"></span></h3>
+      <p>₹250</p>
+      <button onclick="addToCart('Chicken Biryani',250)">Add to Cart</button>
+    </div>
+    <div class="item veg">
+      <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2014/11/paneer-butter-masala-recipe-2.jpg" alt="Paneer Butter Masala">
+      <h3>Paneer Butter Masala<span class="veg-icon"></span></h3> 
+      <p>₹200</p>
+      <button onclick="addToCart('Paneer Butter Masala',200)">Add to Cart</button>
+    </div>
+    <div class="item veg">
+      <img src="https://aroundtheyum.com/wp-content/uploads/2025/06/masala-dosa-recipe-.jpg" alt="Masala Dosa">
+      <h3>Masala Dosa<span class="veg-icon"></span></h3>
+      <p>₹120</p>
+      <button onclick="addToCart('Masala Dosa',120)">Add to Cart</button>
+    </div>
+    <div class="item veg">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXFIhXiqaaKx0splUZoe7MIWqlYTQVTEF3T9v2SiW9VlU6EPhYwb8tUEY&s=10" alt="Idli Sambar">
+      <h3>Idli Sambar<span class="veg-icon"></span></h3>
+      <p>₹50</p>
+      <button onclick="addToCart('Idli Sambar',50)">Add to Cart</button>
+    </div>
+    <div class="item veg">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4P-IEF6ayK9IH-lWAUXujOFDzGL5Vyml4Q2LdTMU9Bg&s=10" alt="Medu Vada">
+      <h3>Medu Vada<span class="veg-icon"></span></h3>
+      <p>₹25</p>
+      <button onclick="addToCart('Medu Vada',25)">Add to Cart</button>
+    </div>
+    <div class="item veg">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYu45g1mR_Lx6IDPfgZs69FjD5zaK3sAMMzDmsA3Hxy4IBF3L6OsheJ54&s=10" alt="Samosa">
+      <h3>Samosa<span class="veg-icon"></span></h3>
+      <p>₹50</p>
+      <button onclick="addToCart('Samosa',50)">Add to Cart</button>
+    </div>
+    <div class="item veg">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuRWJ5E704GpUM42BWI3WGyBny7NSITfejcX5ZhHR8xlt2r906oAFPTRI&s=10"alt="Chole Bhature">
+      <h3>Chole Bhature<span class="veg-icon"></span></h3>
+      <p>₹150</p>
+      <button onclick="addToCart('Chole Bhature',150)">Add to Cart</button>
+    </div>
+    <div class="item veg">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW5D76i67G5eyYnGUu90X-1A6CiCTGaRspm_ER5kQZtA&s=10" alt="Dal Tadka">
+      <h3>Dal Tadka<span class="veg-icon"></span></h3>
+      <p>₹130</p>
+      <button onclick="addToCart('Dal Tadka',130)">Add to Cart</button>
+    </div>
+    <div class="item veg">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5uMTR6A86NPg5l0j1dEUEc0Xck4zM9nsn0LZQFT2LHQ&s=10" alt="Garlic Naan">
+      <h3>Garlic Naan<span class="veg-icon"></span></h3>
+      <p>₹60</p>
+      <button onclick="addToCart('Garlic Naan',60)">Add to Cart</button>
+    </div>
+    <div class="item nonveg">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWii9t_J_jOIVS5jQYulyFSraW-np9yuE5-Drj07qcUQ&s=10"alt="Butter Chicken">
+      <h3>Butter Chicken<span class="nonveg-icon"></span></h3>
+      <p>₹280</p>
+      <button onclick="addToCart('Butter Chicken',280)">Add to Cart</button>
+    </div>
+    <div class="item nonveg">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbY1i5JZyULNOkNSc2dVcAzFgHj0M3EE3h3rxDCzyM9A&s=10" alt="Fish Curry">
+      <h3>Fish Curry<span class="nonveg-icon"></span></h3>
+      <p>₹300</p>
+      <button onclick="addToCart('Fish Curry',300)">Add to Cart</button>
+    </div>
+    <div class="item nonveg">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjQOijEosqg--4_biT8KUHvIC9QnAj-RBeRdAX7H9TQw&s=10" alt="Mutton Rogan Josh">
+      <h3>Mutton Rogan Josh<span class="nonveg-icon"></span></h3>
+      <p>₹350</p>
+      <button onclick="addToCart('Mutton Rogan Josh',350)">Add to Cart</button>
+    </div>
+    <div class="item veg">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_sLvr6jcOTu5LkbY1krM9DuXwtyepQ5-lQoWEp8E42A&s=10" alt="Pav Bhaji">
+      <h3>Pav Bhaji<span class="veg-icon"></span></h3>
+      <p>₹120</p>
+      <button onclick="addToCart('Pav Bhaji',120)">Add to Cart</button>
+    </div>
+    <div class="item veg">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyQ7uxbnMrRm85kj9V5m0TV97npo_01RHtMRoiXvDDKQ&s=10" alt="Aloo Bonda">
+      <h3>Aloo Bonda<span class="veg-icon"></span></h3>
+      <p>₹80</p>
+      <button onclick="addToCart('Aloo Bonda',80)">Add to Cart</button>
+    </div>
+    <div class="item Dessert">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-Ygsz9a_h9duSz4neleWo-3rdlbXFCta2kB5svKjvPg&s=10" alt="Gulab Jamun">
+      <h3>Gulab Jamun<span class="Dessert-icon"></span></h3>
+      <p>₹70</p>
+      <button onclick="addToCart('Gulab Jamun',70)">Add to Cart</button>
+    </div>
+  <div class="item veg">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMNErkGR-hro5_vdsSPyBrhp-FN5SAPy_xeom4DrKYTA&s=10" alt="parota">
+      <h3>parota<span class="veg-icon"></span></h3>
+      <p>₹60</p>
+      <button onclick="addToCart('Parota',60)">Add to Cart</button>
+ </div>
+  <div class="item veg">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwW7PiNmaL1vVtAc5VxhWM24JOL9EHRiazvnEOkBRVKA&s=10" alt="Meals">
+      <h3>Meals<span class="veg-icon"></span></h3>
+      <p>₹150</p>
+      <button onclick="addToCart('Meals',150)">Add to Cart</button>
+ </div>
+  <div class="item nonveg">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa13lYE4u5CMLxOytpdEooSPyXafyY4KnnX6fxZJqXQw&s=10"alt="Mutton Briyani">
+      <h3>Mutton Briyani<span class="nonveg-icon"></span></h3>
+      <p>₹300</p>
+      <button onclick="addToCart('Mutton Briyani',300)">Add to Cart</button>
+ </div>
+    <div class="item Dessert">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1bYbhRCEQfh9NlQXR6EtYwl63gLUIqwzE3rAL0KIcGw&s=10" alt="Ice Cream">
+      <h3>Ice Cream<span class="Dessert-icon"></span></h3>
+      <p>₹100</p>
+      <button onclick="addToCart('Ice Cream',100)">Add to Cart</button>
+    </div>
+    <div class="item Dessert">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtf1sW79ikFRvngjRXLZCoWp26zi9an0VNjT7fvAvoLA&s=10" alt="Falooda">
+      <h3>Falooda<span class="Dessert-icon"></span></h3>
+      <p>₹100</p>
+      <button onclick="addToCart('Falooda',100)">Add to Cart</button>
+    </div>
+    <div class="item Dessert">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFRakodZh5BXjipoRriUBPgYNNXnm4qtjyJhvTxPmPXQ&s=10" alt="Milk Shake">
+      <h3>Milk Shake<span class="Dessert-icon"></span></h3>
+      <p>₹100</p>
+      <button onclick="addToCart('Milk Shake',100)">Add to Cart</button>
+    </div>
+</section>
+
+  <section class="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p class="total">Total: ₹<span id="total">0</span></p>
+    <h3>Customer Details</h3>
+
+<input
+type="text"
+id="customerName"
+placeholder="Customer Name">
+
+<br><br>
+<input
+type="tel"
+id="customerPhone"
+placeholder="Phone Number"
+maxlength="10"
+pattern="[0-9]{10}"
+oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+<br><br>
+
+<label><b>Payment Method</b></label>
+
+<br><br>
+
+<select id="paymentMethod">
+    <option value="Cash">💵 Cash</option>
+    <option value="UPI">📱 UPI</option>
+    <option value="Card">💳 Card</option>
+</select>
+<br><br>
+    <button onclick="placeOrder()">✅ Place Order</button>
+    <button id="printBtn" onclick="printBill()" style="display:none;">
+🖨 Print Bill
+</button>
+
+<button id="downloadBtn" onclick="downloadBill()" style="display:none;">
+📥 Download Bill
+</button>
+  </section>
+  <div id="popup" class="popup">
+    <div class="popup-content">
+        <h2>🍴 Indian Spice Restaurant</h2>
+        <p id="popupMessage"></p>
+        <button onclick="closePopup()">OK</button>
+    </div>
+</div>
+<footer>
+
+<hr>
+
+<h3>Indian Spice Restaurant</h3>
+
+<p>📍 Chennai</p>
+
+<p>📞 +91 9876543210</p>
+
+<p>📧 indianspice@gmail.com</p>
+
+<p>© 2026 All Rights Reserved</p>
+
+</footer>
+<script src="script.js"> </script>
+</body>
+</html>
